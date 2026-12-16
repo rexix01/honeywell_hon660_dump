@@ -1,0 +1,13 @@
+kernel: kernel
+dtb: dtb/01_dtbdump_Qualcomm_Technologies,_Inc._MSM_8916_MTP.dtb
+ramdisk: ramdisk/
+header version: 1
+os_version: 13.0.0
+os_patch_level: 2026-02
+pagesize: 4096
+base: 0x00000000
+kernel_offset: 0x00008000
+ramdisk_offset: 0x01000000
+tags_offset: 0x00000100
+board: ''
+cmdline: 'androidboot.hardware=qcom user_debug=31 msm_rtb.filter=0x37 ehci-hcd.park=3 lpm_levels.sleep_disabled=1 sched_enable_hmp=1 sched_enable_power_aware=1 service_locator.enable=1 loop.max_part=7 firmware_class.path=/vendor/firmware_mnt/image buildvariant=user veritykeyid=id:489559031bc7ce83b5950e1502b1030763284cf9'

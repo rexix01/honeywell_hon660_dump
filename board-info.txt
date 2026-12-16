@@ -1,0 +1,3 @@
+require version-baseband=3.1.c27-00050-SDM660_GEN_PACK-1.36462.6
+require version-trustzone=TZ.BF.4.0.7.1-00090
+require version-vendor=1785917928

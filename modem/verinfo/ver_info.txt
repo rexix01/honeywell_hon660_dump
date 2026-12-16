@@ -1,0 +1,24 @@
+{
+    "Image_Build_IDs": {
+        "adsp": "ADSP.VT.4.1.c1-00039-SDM660-1", 
+        "apps": "LA.UM.11.2.1.c26-03400-sdm660.0-2", 
+        "boot": "BOOT.XF.1.4-00290-S660LZB-9", 
+        "btfm": "BTFM.CHE.2.1.5.c5-00045-QCACHROMZ-2", 
+        "cdsp": "CDSP.VT.1.1.c1-00027-SDM660-1", 
+        "common": "SDM660.LA.6.0.c25-00017-STD.PROD-1", 
+        "cpev2": "CPE.TSF.2.0-00006-W9335AAAAAAAZQ-1", 
+        "glue": "GLUE.SDM660_LA.3.0.6-00037-NOOP_TEST-1", 
+        "modem": "MPSS.AT.3.1.c27-00050-SDM660_GEN_PACK-1.36462.6", 
+        "rpm": "RPM.BF.1.8-00068-SDM660AAAAANAZR-1", 
+        "tz": "TZ.BF.4.0.7.1-00090-S660AAAAANAZT-1", 
+        "video": "VIDEO.VE.4.4-00079-PROD-2", 
+        "wdsp": "WDSP.9340.1.0.c1-00012-W9340AAAAAAAZQ-1", 
+        "wlan": "WLAN.HL.3.3.5.c1-01386-QCAHLSWMTPLZ_IOTR1-1"
+    }, 
+    "Metabuild_Info": {
+        "Meta_Build_ID": "SDM660.LA.6.0.c25-00017-STD.PROD-1", 
+        "Product_Flavor": "asic", 
+        "Time_Stamp": "2026-08-05 16:11:09"
+    }, 
+    "Version": "1.0"
+}

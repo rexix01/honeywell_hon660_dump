@@ -1,0 +1,20 @@
+## hon660-user 13 96.00.08 0148 release-keys
+- Manufacturer: honeywell
+- Platform: sdm660
+- Codename: hon660
+- Brand: Honeywell
+- Flavor: hon660-user
+- Release Version: 13
+- Kernel Version: 4.19.157
+- Id: 96.00.08
+- Incremental: 0148
+- Tags: release-keys
+- CPU Abilist: arm64-v8a,armeabi-v7a,armeabi
+- A/B Device: true
+- Treble Device: true
+- Locale: en-US
+- Screen Density: undefined
+- Fingerprint: Honeywell/hon660/hon660:13/96.00.08/0148:user/release-keys
+- OTA version: 
+- Branch: hon660-user-13-96.00.08-0148-release-keys
+- Repo: honeywell_hon660_dump

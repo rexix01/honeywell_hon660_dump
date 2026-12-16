@@ -1,0 +1,21 @@
+####################################
+# from generate-common-build-props
+# These properties identify this partition image.
+####################################
+ro.product.bootimage.device=hon660
+ro.product.bootimage.model=sdm660 for arm64
+ro.product.bootimage.name=hon660
+ro.product.bootimage.brand=Honeywell
+ro.product.bootimage.manufacturer=Honeywell
+ro.bootimage.build.date=Wed Aug  5 16:18:48 CST 2026
+ro.bootimage.build.date.utc=1785917928
+ro.bootimage.build.fingerprint=Honeywell/hon660/hon660:13/96.00.08/0148:user/release-keys
+ro.bootimage.build.id=96.00.08
+ro.bootimage.build.tags=release-keys
+ro.bootimage.build.type=user
+ro.bootimage.build.version.incremental=0148
+ro.bootimage.build.version.release=13
+ro.bootimage.build.version.release_or_codename=13
+ro.bootimage.build.version.sdk=33
+# end of file
+

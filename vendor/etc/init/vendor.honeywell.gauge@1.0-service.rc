@@ -1,0 +1,29 @@
+service vendor.honeywell.gauge-service /vendor/bin/hw/vendor.honeywell.gauge@1.0-service
+    # "class hal" causes a race condition on some devices due to files created
+    # in /data. As a workaround, postpone startup until later in boot once
+    # /data is mounted.
+    class hal charger
+    user system
+    group system
+    capabilities WAKE_ALARM BLOCK_SUSPEND
+    file /dev/kmsg w
+
+on property:persist.vendor.gauge.service=1
+    chown system system /sys/class/power_supply/smart_battery/addr
+    chmod 0664 /sys/class/power_supply/smart_battery/addr
+    chown system system /sys/class/power_supply/smart_battery/mode
+    chmod 0664 /sys/class/power_supply/smart_battery/mode
+    chown system system /sys/class/power_supply/smart_battery/count
+    chmod 0664 /sys/class/power_supply/smart_battery/count
+    chown system system /sys/class/power_supply/smart_battery/data
+    chmod 0664 /sys/class/power_supply/smart_battery/data
+    chown system system /dev/hon_battery_authentication
+    chmod 0664 /dev/hon_battery_authentication
+    chown system system /sys/class/power_supply/smart_battery/input_suspend
+    chmod 664 /sys/class/power_supply/smart_battery/input_suspend
+    chown system system /sys/class/qcom-battery/suspend_status
+    chmod 664 /sys/class/qcom-battery/suspend_status
+    chown system system /sys/class/power_supply/smart_battery/present
+    chmod 0664 /sys/class/power_supply/smart_battery/present
+    chown system system /dev/hon_battery_authentication
+    chmod 0664 /dev/hon_battery_authentication
